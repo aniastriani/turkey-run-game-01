@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Run — Escape Thanksgiving Dinner</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1c0f2a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; overflow: hidden; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #2e1a4d; }
+  #help { color: #cbb8e8; font: 14px/1.5 sans-serif; text-align: center; padding: 8px; }
+  #help b { color: #ffd98a; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help"><b>SPACE / ↑</b> jump (twice in the air) &nbsp;·&nbsp; <b>↓ / S</b> slide &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> sound &nbsp;·&nbsp; <b>R</b> restart — outrun the farmer, jump the fences, hay and oven, dodge the falling knives, grab corn, and reach the forest at 1500 m.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
